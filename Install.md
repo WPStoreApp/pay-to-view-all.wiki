@@ -1,0 +1,1 @@
+# 如何安装并使用 Pay to View All
