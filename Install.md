@@ -11,9 +11,10 @@
 注册 [Payjs.cn](https://payjs.cn/ref/MDNXMD)，开通商户后，获取商户号和密钥
 
 ![](https://ws1.sinaimg.cn/large/006tNc79ly1fnxrey9s67j31kw0ofabv.jpg)
+
 ## 3. 启用 WordPress 的允许用户注册
 
-![](https://ws4.sinaimg.cn/large/006tNc79ly1fnxstmkm4mj30o00csweu.jpg)
+![](https://ws2.sinaimg.cn/large/006tNc79ly1fnz0dhuihej30om07mmx5.jpg)
 
 ## 4. 安装并启用插件后，进入「设置」——「付费阅读设置」配置插件
 
